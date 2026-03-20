@@ -74,8 +74,9 @@
     </section>
 
     <!-- Program Section -->
-    <section id="program" class="max-w-6xl mx-auto my-16 px-4">
-        <h2 class="text-4xl font-bold text-center mb-12 text-gray-900">Program & Layanan</h2>
+    <section id="program" class="bg-gradient-to-br from-sky-100 to-blue-100 py-16 px-4 my-16">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-900">Program & Layanan</h2>
         
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
             @forelse($programs as $program)
@@ -94,6 +95,7 @@
             </div>
             @endforelse
         </div>
+        </div>
     </section>
 
     <!-- Keunggulan Section -->
@@ -103,8 +105,8 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
             @forelse($advantages as $advantage)
             <div class="p-6 border-2 border-gray-300 rounded-lg text-center bg-white">
-                <h3 class="text-lg font-bold mb-3 text-gray-900">{{ $advantage->title }}</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">{{ $advantage->description }}</p>
+                <h3 class="text-lg font-bold mb-3 text-gray-900 break-words">{{ $advantage->title }}</h3>
+                <p class="text-gray-600 text-sm leading-relaxed break-words whitespace-normal">{{ $advantage->description }}</p>
             </div>
             @empty
             <div class="col-span-full text-center text-gray-500">
@@ -115,9 +117,10 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="max-w-6xl mx-auto my-16 px-4">
-        <h2 class="text-4xl font-bold text-center mb-4 text-gray-900">Hubungi Kami</h2>
-        <p class="text-center text-gray-600 mb-12 text-lg">Kami siap menjawab pertanyaan Anda tentang pendaftaran dan informasi lainnya</p>
+    <section id="contact" class="bg-gradient-to-br from-sky-100 to-blue-100 py-16 px-4 my-16">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-gray-900">Hubungi Kami</h2>
+            <p class="text-center text-gray-600 mb-12 text-lg">Kami siap menjawab pertanyaan Anda tentang pendaftaran dan informasi lainnya</p>
         
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
             <div>
@@ -139,6 +142,7 @@
                 <p class="text-gray-600 mb-6">Hubungi kami langsung melalui WhatsApp untuk informasi lebih lanjut dan pendaftaran</p>
                 <a href="https://wa.me/6281102404756" class="bg-green-500 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-600 transition inline-block">Hubungi Via Whatsapp</a>
             </div>
+        </div>
         </div>
     </section>
 
